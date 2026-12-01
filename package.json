@@ -1,0 +1,9 @@
+{
+  "name": "lilievet-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monitoreo de LilieVET: revisa la página, la app y Supabase y avisa por correo.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
